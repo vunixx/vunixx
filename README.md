@@ -2,7 +2,7 @@
   <img src="https://avatars.githubusercontent.com/u/209423808?v=4" width="50%" />
 </p>
 
-<h1 align="center">Raihan Croniawan Ramadhan</h1>
+<h1 align="center">Raihan Croniawan R.</h1>
 
 <p align="center">
   Developer | Game Creator | System Builder
@@ -109,5 +109,5 @@ My work ranges from interactive game experiences to web applications, backend se
 <p align="center">
   <strong>Code. Build. Improve.</strong>
   <br />
-  Raihan Croniawan Ramadhan | Yogyakarta, Indonesia
+  Raihan Croniawan R. | Yogyakarta, Indonesia
 </p>
